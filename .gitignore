@@ -1,0 +1,24 @@
+# YOLO
+runs/
+*.pt
+
+# data (제일 중요)
+data/
+*.mp4
+*.avi
+*.jpg
+*.png
+
+# cache
+__pycache__/
+
+# env
+.env
+
+# frontend
+node_modules/
+dist/
+
+# output 결과
+outputs/
+src/pipeline/outputs/
