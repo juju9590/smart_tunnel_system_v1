@@ -22,3 +22,5 @@ dist/
 # output 결과
 outputs/
 src/pipeline/outputs/
+
+.vscode/
